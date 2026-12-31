@@ -28,6 +28,7 @@ docker compose -f docker-compose.example.yml up -d --build
 - `GET /v1/voices`: エイリアス辞書とキャッシュ済み話者一覧
 - `POST /api/refresh`: 設定・エイリアス・`/speakers` キャッシュの即時再読込
 - `GET /health`: プロキシおよび各エンジンの稼働状態
+- `GET /voices`: ブラウザ向け話者・エイリアス一覧ページ（検索・絞り込み・コピー・試聴対応）
 
 ## 話者解決の優先順位
 
