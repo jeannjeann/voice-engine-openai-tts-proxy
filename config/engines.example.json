@@ -1,0 +1,29 @@
+{
+  "default_model": "tts-1",
+  "default_voice": "aivis:まお:ノーマル",
+  "generic_models": ["tts-1", "tts-1-hd", "voicevox-v1", "auto"],
+  "search_order": ["aivis", "voicevox", "nemo"],
+  "cache_ttl_seconds": 300,
+  "default_response_format": "mp3",
+  "alias_file": "/app/config/voice_aliases.json",
+  "engines": {
+    "voicevox": {
+      "url": "http://voicevox_engine:50021",
+      "enabled": true,
+      "default_speaker": "四国めたん:ノーマル",
+      "timeout_seconds": 60
+    },
+    "nemo": {
+      "url": "http://nemo_engine:50121",
+      "enabled": true,
+      "default_speaker": "女声1:ノーマル",
+      "timeout_seconds": 60
+    },
+    "aivis": {
+      "url": "http://aivis_engine:10101",
+      "enabled": true,
+      "default_speaker": "まお:ノーマル",
+      "timeout_seconds": 120
+    }
+  }
+}
