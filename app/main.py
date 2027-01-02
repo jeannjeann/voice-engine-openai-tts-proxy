@@ -1149,6 +1149,7 @@ async def list_models() -> dict[str, Any]:
     }
 
 
+@app.get("/v1/audio/voices")
 @app.get("/v1/voices")
 async def list_voices() -> dict[str, Any]:
     store.reload_if_needed()
